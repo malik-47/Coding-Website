@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign Agency</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #050505;
+            color: white;
+        }
+
+        /* NAVBAR */
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            position: sticky;
+            top: 0;
+            background: #000;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #00ff9d;
+        }
+
+        /* HERO */
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 8%;
+            background: radial-gradient(circle at top right, #003c2a, #000);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            max-width: 600px;
+        }
+
+        .hero span {
+            color: #00ff9d;
+        }
+
+        .hero p {
+            margin: 20px 0;
+            max-width: 500px;
+            color: #bbb;
+        }
+
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: #00ff9d;
+            color: black;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* PORTFOLIO */
+
+        .portfolio {
+            padding: 80px 8%;
+        }
+
+        .portfolio h2 {
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #111;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card p {
+            padding: 15px;
+            font-size: 14px;
+        }
+
+        /* SERVICES */
+
+        .services {
+            padding: 80px 8%;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .service {
+            background: #0c0c0c;
+            padding: 25px;
+            border-radius: 10px;
+            transition: .3s;
+            border: 1px solid #222;
+        }
+
+        .service:hover {
+            border-color: #00ff9d;
+            transform: translateY(-8px);
+        }
+
+        .service h4 {
+            margin-bottom: 10px;
+            color: #00ff9d;
+        }
+
+        /* BIG TEXT */
+
+        .big-text {
+            text-align: center;
+            padding: 120px 10%;
+            font-size: 32px;
+            background: linear-gradient(180deg, #000, #020202);
+        }
+
+        .big-text span {
+            color: #00ff9d;
+        }
+
+        /* PROCESS */
+
+        .process {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .steps {
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .step {
+            background: #0d0d0d;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #00ff9d;
+            text-align: left;
+        }
+
+        /* PARTNERS */
+
+        .partners {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .partner-logos {
+            margin-top: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .partner-logos img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        /* FOOTER */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #000;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px) {
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <header>
+
+        <div class="logo">WEBDESIGN</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+
+        <h1>Design & Build Websites That Help <span>Your Business Grow</span></h1>
+
+        <p>
+            Professional websites designed to grow your business and improve your online presence.
+        </p>
+
+        <button>Get Started</button>
+
+    </section>
+
+
+    <section class="portfolio">
+
+        <h2>Recent Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+                <p>Website UI Design</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166">
+                <p>Modern Landing Page</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+                <p>Dashboard Development</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="services">
+
+        <h2>Our Solutions For Your Digital Growth</h2>
+
+        <div class="service-grid">
+
+            <div class="service">
+                <h4>Custom Websites</h4>
+                <p>Fully responsive websites designed with modern technologies.</p>
+            </div>
+
+            <div class="service">
+                <h4>UI/UX Design</h4>
+                <p>Beautiful and user friendly design that improves engagement.</p>
+            </div>
+
+            <div class="service">
+                <h4>Mobile Optimization</h4>
+                <p>Fast loading websites optimized for all mobile devices.</p>
+            </div>
+
+            <div class="service">
+                <h4>CMS Development</h4>
+                <p>Manage website content easily with powerful CMS systems.</p>
+            </div>
+
+            <div class="service">
+                <h4>SEO Optimization</h4>
+                <p>Improve rankings and grow traffic with SEO strategies.</p>
+            </div>
+
+            <div class="service">
+                <h4>Maintenance</h4>
+                <p>Continuous updates and support for your website.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="big-text">
+
+        We build websites which you <span>can't ignore</span>
+
+    </section>
+
+
+    <section class="process">
+
+        <h2>How We Work</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <h4>Discovery Call</h4>
+                <p>We understand your project goals and requirements.</p>
+            </div>
+
+            <div class="step">
+                <h4>Proposal & Planning</h4>
+                <p>We create a strategy and roadmap for the project.</p>
+            </div>
+
+            <div class="step">
+                <h4>Design & Development</h4>
+                <p>We design and develop your professional website.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="partners">
+
+        <h2>Our Happy Partners</h2>
+
+        <div class="partner-logos">
+
+            <img src="https://randomuser.me/api/portraits/men/1.jpg">
+            <img src="https://randomuser.me/api/portraits/men/2.jpg">
+            <img src="https://randomuser.me/api/portraits/women/3.jpg">
+            <img src="https://randomuser.me/api/portraits/men/4.jpg">
+            <img src="https://randomuser.me/api/portraits/women/5.jpg">
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        © 2026 WebDesign Agency
+
+    </footer>
+
+
+</body>
+
+</html>
